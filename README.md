@@ -80,4 +80,4 @@ ArchAmp is a fan project. It isn't connected to Winamp, Omarchy or any station a
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE), and [THIRD_PARTY.md](THIRD_PARTY.md) for the parts that belong to other people.
