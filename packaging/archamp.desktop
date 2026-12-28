@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ArchAmp
+GenericName=Media Player
+Comment=Skinnable Winamp-style player for music, video and internet radio
+Exec=archamp %U
+Icon=archamp
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/x-wav;audio/mp4;audio/x-mpegurl;video/mp4;video/x-matroska;video/webm;
+StartupWMClass=archamp
